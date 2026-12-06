@@ -2,8 +2,6 @@
 
 Signal is a full-stack application that **classifies every user query and routes it to the AI model best suited to answer it**. Coding questions go to a large code-capable model, creative requests go to a creative model, and everything else goes to a fast general-purpose model. Every request is logged to MongoDB and surfaced in an analytics dashboard.
 
-The entire stack is designed to run on **free-tier APIs** (Groq, Google Gemini, OpenRouter), with automatic fallbacks so a single provider outage or rate limit does not break the app.
-
 ## Features
 
 - **Automatic query classification** into `CODING`, `CREATIVE`, or `GENERAL`
