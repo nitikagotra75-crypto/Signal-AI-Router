@@ -1,4 +1,4 @@
-# Signal – Smart AI Router
+# Signal : Smart AI Router
 
 Signal is a full-stack application that **classifies every user query and routes it to the AI model best suited to answer it**. Coding questions go to a large code-capable model, creative requests go to a creative model, and everything else goes to a fast general-purpose model. Every request is logged to MongoDB and surfaced in an analytics dashboard.
 
