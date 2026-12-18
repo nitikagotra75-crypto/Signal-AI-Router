@@ -110,11 +110,6 @@ GEMINI_API_KEY=your_gemini_key
 GROQ_API_KEY=your_groq_key
 OPENROUTER_API_KEY=your_openrouter_key
 
-# Optional
-PORT=5000
-CLIENT_ORIGIN=http://localhost:5173
-```
-
 Then start the server:
 
 ```bash
